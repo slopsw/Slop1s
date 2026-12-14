@@ -1,0 +1,151 @@
+{
+  "protocol": "slop-tools",
+  "version": "3.0.0",
+  "noninteractive": true,
+  "flags": {
+    "--json": "one JSON envelope on stdout; no prose",
+    "--dry-run": "fully validate using temporary storage; do not publish requested output"
+  },
+  "commands": {
+    "schema": {
+      "arguments": [],
+      "writes": false
+    },
+    "format-schema": {
+      "arguments": [],
+      "writes": false,
+      "scope": "partial machine-readable 1S disk layouts"
+    },
+    "classes": {
+      "arguments": [],
+      "writes": false,
+      "options": {
+        "--prefix": "class name prefix",
+        "--offset": ">=0, default 0",
+        "--limit": "1..1000, default 100"
+      },
+      "scope": "native registration evidence plus parser support; not all entries are 1S asset classes"
+    },
+    "info": {
+      "arguments": [
+        "source.1s"
+      ],
+      "writes": false,
+      "options": {
+        "--layout": [
+          "auto",
+          "modern",
+          "legacy-v1"
+        ]
+      }
+    },
+    "verify": {
+      "arguments": [
+        "source.1s"
+      ],
+      "writes": false,
+      "options": {
+        "--layout": [
+          "auto",
+          "modern",
+          "legacy-v1"
+        ]
+      }
+    },
+    "fields": {
+      "arguments": [
+        "source.1s|workspace"
+      ],
+      "writes": false,
+      "options": {
+        "--prefix": "field path prefix",
+        "--path": "exact field path",
+        "--offset": ">=0, default 0",
+        "--limit": "1..1000, default 100",
+        "--full": "include unabridged values"
+      }
+    },
+    "sample": {
+      "arguments": [
+        "source.1s|workspace"
+      ],
+      "writes": false,
+      "options": {
+        "--path": "required exact scalar keyframe stream or shared-field alias",
+        "--time": "required repeatable raw u32 tick; 1..1000 values in evaluation order"
+      },
+      "scope": "float modes 0/1/2/3, including native TCB preprocessing; raw key time; controller clock not applied; cursor starts at zero"
+    },
+    "extract": {
+      "arguments": [
+        "source.1s",
+        "new-workspace"
+      ],
+      "writes": true,
+      "options": {
+        "--layout": [
+          "auto",
+          "modern",
+          "legacy-v1"
+        ]
+      }
+    },
+    "pack": {
+      "arguments": [
+        "workspace",
+        "new-output.1s"
+      ],
+      "writes": true
+    },
+    "patch": {
+      "arguments": [
+        "workspace",
+        "patch.json",
+        "new-workspace"
+      ],
+      "writes": true
+    },
+    "audit": {
+      "arguments": [
+        "directory",
+        "new-report.json"
+      ],
+      "writes": true
+    }
+  },
+  "patch": {
+    "schema_version": "1.0",
+    "source_sha256": "required hash from fields result",
+    "operations": [
+      {
+        "path": "exact segment path",
+        "index": "optional zero-based array element",
+        "expect": "required current value",
+        "value": "replacement"
+      }
+    ]
+  },
+  "exits": {
+    "0": "SUCCESS",
+    "2": "USAGE",
+    "3": "INPUT_NOT_FOUND",
+    "4": "OUTPUT_EXISTS",
+    "5": "INVALID_FORMAT",
+    "6": "VALIDATION_FAILED",
+    "7": "IO_ERROR",
+    "8": "PRECONDITION_FAILED"
+  },
+  "guarantees": [
+    "UTF-8 JSON",
+    "existing outputs never overwritten",
+    "atomic publication in JSON mode",
+    "patch requires a source hash and old values",
+    "bounded field queries",
+    "dry-run never publishes requested output"
+  ],
+  "limits": [
+    "file-format validation does not prove game rendering compatibility",
+    "patch supports structural scene workspaces, not heuristic raw workspaces",
+    "patch forbids structural counters, tokens and binary blobs"
+  ]
+}

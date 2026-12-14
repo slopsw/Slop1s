@@ -1,0 +1,5499 @@
+{
+  "format": "Slop1s-native-classes-1",
+  "image_sha256": "90afad5a6bfe16427386cd5cd473026d46745eeb2e6c8e99e62bb0e26b7e9827",
+  "count": 408,
+  "notes": [
+    "Specific registration pattern/factory path only; not an exhaustive engine registry proof.",
+    "Registered runtime classes include network/UI/audio; registration does not prove occurrence in 1S assets.",
+    "Decoder locations were resolved from constructor vtables and RTTI, not guessed from names."
+  ],
+  "classes": [
+    {
+      "name": "AccountData",
+      "stamp": "0x19230447",
+      "decoder": "0x006C9BF0",
+      "base_classes": [
+        "AccountData",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "AccountDataNx",
+      "stamp": "0x22C5050D",
+      "decoder": "0x00410930",
+      "base_classes": [
+        "AccountDataNx",
+        "AccountData",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "AccountDataProfile",
+      "stamp": "0x422B0718",
+      "decoder": "0x0040FAF0",
+      "base_classes": [
+        "AccountDataProfile",
+        "AccountData",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "AccountDataSp",
+      "stamp": "0x22C7050A",
+      "decoder": "0x00410D00",
+      "base_classes": [
+        "AccountDataSp",
+        "AccountData",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "AlphaProperty",
+      "stamp": "0x2359054B",
+      "decoder": "0x006AF940",
+      "base_classes": [
+        "the::AlphaProperty",
+        "the::RenderProperty",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "BackFaceProperty",
+      "stamp": "0x32390645",
+      "decoder": "0x006AFD70",
+      "base_classes": [
+        "the::BackFaceProperty",
+        "the::RenderProperty",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "BasicRenderScenario",
+      "stamp": "0x48A90776",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::BasicRenderScenario",
+        "the::RenderScenario",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "BitmapFont",
+      "stamp": "0x150B03F4",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::BitmapFont",
+        "the::Font",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "BlinkButton",
+      "stamp": "0x1969046C",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::BlinkButton",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "BlinkMark",
+      "stamp": "0x10E2037B",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "BlinkMark",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "BoldFilterFont",
+      "stamp": "0x27E1057E",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::BoldFilterFont",
+        "the::Font",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "BufferedSource",
+      "stamp": "0x29010594",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::BufferedSource",
+        "the::BasicSource",
+        "the::SoundSource",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "CaptionWindow",
+      "stamp": "0x23C60546",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::CaptionWindow",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChClientUdpAddrPacket",
+      "stamp": "0x56300806",
+      "decoder": "0x00401D40",
+      "base_classes": [
+        "ChClientUdpAddrPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChCreateRoomReplyPacket",
+      "stamp": "0x69370900",
+      "decoder": "0x00401AD0",
+      "base_classes": [
+        "ChCreateRoomReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChCreateRoomRequestPacket",
+      "stamp": "0x7CFC09DD",
+      "decoder": "0x00405830",
+      "base_classes": [
+        "ChCreateRoomRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChGetCurrentGpReplyPacket",
+      "stamp": "0x7C3B09C9",
+      "decoder": "0x00407DA0",
+      "base_classes": [
+        "ChGetCurrentGpReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChGetCurrentGpRequestPacket",
+      "stamp": "0x91920AA6",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "ChGetCurrentGpRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChGetRoomListReplyPacket",
+      "stamp": "0x72860968",
+      "decoder": "0x00404200",
+      "base_classes": [
+        "ChGetRoomListReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChGetRoomListRequestPacket",
+      "stamp": "0x871B0A45",
+      "decoder": "0x004AAC60",
+      "base_classes": [
+        "ChGetRoomListRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChJoinGrandprixRoomReplyPacket",
+      "stamp": "0xB53C0BEB",
+      "decoder": "0x00419900",
+      "base_classes": [
+        "ChJoinGrandprixRoomReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChJoinGrandprixRoomRequestPacket",
+      "stamp": "0xCED70CC8",
+      "decoder": "0x004061B0",
+      "base_classes": [
+        "ChJoinGrandprixRoomRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChJoinRoomReplyPacket",
+      "stamp": "0x584A083C",
+      "decoder": "0x00401AD0",
+      "base_classes": [
+        "ChJoinRoomReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChJoinRoomRequestPacket",
+      "stamp": "0x6A870919",
+      "decoder": "0x00405D40",
+      "base_classes": [
+        "ChJoinRoomRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChRequestChDynamicReplyPacket",
+      "stamp": "0xA8830B68",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "ChRequestChDynamicReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChRequestChDynamicRequestPacket",
+      "stamp": "0xC1180C45",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "ChRequestChDynamicRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChRequestChStaticReplyPacket",
+      "stamp": "0x9DB80B0B",
+      "decoder": "0x004020C0",
+      "base_classes": [
+        "ChRequestChStaticReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChRequestChStaticRequestPacket",
+      "stamp": "0xB5930BE8",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "ChRequestChStaticRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChSecedeRoomReplyPacket",
+      "stamp": "0x689508F5",
+      "decoder": "0x00401AD0",
+      "base_classes": [
+        "ChSecedeRoomReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChSecedeRoomRequestPacket",
+      "stamp": "0x7C4409D2",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "ChSecedeRoomRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Challenge1Stage",
+      "stamp": "0x2CF405A8",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "Challenge1Stage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Challenge2Stage",
+      "stamp": "0x2CFA05A9",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "Challenge2Stage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Challenge3Stage",
+      "stamp": "0x2D0005AA",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "Challenge3Stage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Challenge4Stage",
+      "stamp": "0x2D0605AB",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "Challenge4Stage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChallengeReadyStage",
+      "stamp": "0x4935076C",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ChallengeReadyStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChallengeSelectStage",
+      "stamp": "0x514107D7",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ChallengeSelectStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "CharPanel",
+      "stamp": "0x1082036E",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::CharPanel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "CharSequence",
+      "stamp": "0x1DBB04B7",
+      "decoder": "0x006D4E30",
+      "base_classes": [
+        "the::CharSequence",
+        "the::JiKeyframeInstance",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "CharacterCard",
+      "stamp": "0x22A20507",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "CharacterCard",
+        "FocusCard",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ChaseCameraman",
+      "stamp": "0x27520569",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "ChaseCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ColorCard",
+      "stamp": "0x11120379",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ColorCard",
+        "FocusCard",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ColorTontroller",
+      "stamp": "0x30670634",
+      "decoder": "0x006A0700",
+      "base_classes": [
+        "the::ColorTontroller",
+        "the::Tontroller",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ComboBox",
+      "stamp": "0x0D710319",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::ComboBox",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Container",
+      "stamp": "0x119C03A3",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::Container",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "CutEffect",
+      "stamp": "0x10CC0379",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "CutEffect",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "DashboardPanel",
+      "stamp": "0x284E0578",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::DashboardPanel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "DriveCameraman",
+      "stamp": "0x2863057F",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "DriveCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Edit",
+      "stamp": "0x03860186",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::Edit",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "FaceCameraman",
+      "stamp": "0x213E04F4",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "FaceCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "FinalCameraman",
+      "stamp": "0x27A5056F",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "FinalCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "FixedCameraman",
+      "stamp": "0x27F90575",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "FixedCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "FlacInputSource",
+      "stamp": "0x2E3805F7",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::FlacInputSource",
+        "the::BasicSource",
+        "the::SoundSource",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "FlagIndiGameStage",
+      "stamp": "0x389F066C",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "FlagIndiGameStage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "FlagTeamGameStage",
+      "stamp": "0x38C9066F",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "FlagTeamGameStage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "FloatTontroller",
+      "stamp": "0x2FFF062B",
+      "decoder": "0x0069F9F0",
+      "base_classes": [
+        "the::FloatTontroller",
+        "the::Tontroller",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "FogProperty",
+      "stamp": "0x19AA0481",
+      "decoder": "0x006B0280",
+      "base_classes": [
+        "the::FogProperty",
+        "the::RenderProperty",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "FrameRender",
+      "stamp": "0x190F044B",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::FrameRender",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "FrontCameraman",
+      "stamp": "0x2905058E",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "FrontCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameControlPacket",
+      "stamp": "0x3ACB06B3",
+      "decoder": "0x0040D4A0",
+      "base_classes": [
+        "GameControlPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameFinalAniPacket",
+      "stamp": "0x3F4606D4",
+      "decoder": "0x0040F270",
+      "base_classes": [
+        "GameFinalAniPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameFinalIndiStage",
+      "stamp": "0x3FD606DC",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GameFinalIndiStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameFinalTeamStage",
+      "stamp": "0x3FF406DF",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GameFinalTeamStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameFlagGameScorePacket",
+      "stamp": "0x666C08C2",
+      "decoder": "0x0040A3E0",
+      "base_classes": [
+        "GameFlagGameScorePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameFlagRequestAddScorePacket",
+      "stamp": "0xA5A60B3A",
+      "decoder": "0x0040A280",
+      "base_classes": [
+        "GameFlagRequestAddScorePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameFlagSetScorePacket",
+      "stamp": "0x5ED70874",
+      "decoder": "0x0040F270",
+      "base_classes": [
+        "GameFlagSetScorePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameKartItemInfoPacket",
+      "stamp": "0x5FC3087F",
+      "decoder": "0x0040EAF0",
+      "base_classes": [
+        "GameKartItemInfoPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameKartPacket",
+      "stamp": "0x27250564",
+      "decoder": "0x0040CA20",
+      "base_classes": [
+        "GameKartPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameRaceTimePacket",
+      "stamp": "0x3F8206DC",
+      "decoder": "0x0040F270",
+      "base_classes": [
+        "GameRaceTimePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameReadyStage",
+      "stamp": "0x27620563",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GameReadyStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameReportPacket",
+      "stamp": "0x3438064E",
+      "decoder": "0x0040F270",
+      "base_classes": [
+        "GameReportPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameResultPacket",
+      "stamp": "0x345C0651",
+      "decoder": "0x0040DA00",
+      "base_classes": [
+        "GameResultPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameSlotPacket",
+      "stamp": "0x27C00574",
+      "decoder": "0x0040C520",
+      "base_classes": [
+        "GameSlotPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameTeamBoosterRequestAddGaugePacket",
+      "stamp": "0x02690E12",
+      "decoder": "0x0040F0F0",
+      "base_classes": [
+        "GameTeamBoosterRequestAddGaugePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameTeamBoosterSetGaugePacket",
+      "stamp": "0xA71E0B4C",
+      "decoder": "0x0040F0F0",
+      "base_classes": [
+        "GameTeamBoosterSetGaugePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GameUserLeaveNoticePacket",
+      "stamp": "0x7CE909C0",
+      "decoder": "0x0040A3E0",
+      "base_classes": [
+        "GameUserLeaveNoticePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GarageCard",
+      "stamp": "0x144003C1",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GarageCard",
+        "FocusCard",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GarageStage",
+      "stamp": "0x18D5043B",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GarageStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GazeCameraman",
+      "stamp": "0x2248050C",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "GazeCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GdiFont",
+      "stamp": "0x0A0B02AB",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::GdiFont",
+        "the::Font",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GiftBoxCard",
+      "stamp": "0x1894042D",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GiftBoxCard",
+        "the::Container",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GiftBoxStage",
+      "stamp": "0x1D9504A7",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GiftBoxStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GiftReceiveLog",
+      "stamp": "0x2818056F",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GiftReceiveLog",
+        "the::Container",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GiftSendLog",
+      "stamp": "0x18DF0436",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GiftSendLog",
+        "the::Container",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoCourse",
+      "stamp": "0x0D730327",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoCourse",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoEndOfRecord",
+      "stamp": "0x20DE04E1",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "GoEndOfRecord",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemAngel",
+      "stamp": "0x184D042C",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemAngel",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemAreaUfo",
+      "stamp": "0x219904E8",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemAreaUfo",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemBalloon",
+      "stamp": "0x21E8050C",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemBalloon",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemBanana",
+      "stamp": "0x1CB30486",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemBanana",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemCloud",
+      "stamp": "0x187F043C",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemCloud",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemCloudBlack",
+      "stamp": "0x32F90619",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemCloudBlack",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemCokeRocket",
+      "stamp": "0x3300062F",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemCokeRocket",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemCokebomb",
+      "stamp": "0x27610567",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemCokebomb",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemCube",
+      "stamp": "0x143403C4",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemCube",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemDevil",
+      "stamp": "0x186D0439",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemDevil",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemDrmad",
+      "stamp": "0x186E042D",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemDrmad",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemDummy",
+      "stamp": "0x18A70451",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemDummy",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemEmp",
+      "stamp": "0x10740367",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemEmp",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemForceZone",
+      "stamp": "0x2D4605D0",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemForceZone",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemGhost",
+      "stamp": "0x188F044A",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemGhost",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemHeadBand",
+      "stamp": "0x265C052C",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemHeadBand",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemInfectedBomb",
+      "stamp": "0x409E06E7",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemInfectedBomb",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemMagnet",
+      "stamp": "0x1D0104A1",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemMagnet",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemMine",
+      "stamp": "0x145003CE",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemMine",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemObstacle",
+      "stamp": "0x27BA0572",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemObstacle",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemRocket",
+      "stamp": "0x1D4C04AD",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemRocket",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemRollingCokebomb",
+      "stamp": "0x591E083E",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemRollingCokebomb",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemRollingbomb",
+      "stamp": "0x3B1206BC",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemRollingbomb",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemShield",
+      "stamp": "0x1D33049E",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemShield",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemSiren",
+      "stamp": "0x18B60446",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemSiren",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemSlot",
+      "stamp": "0x148203E7",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemSlot",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemSpring",
+      "stamp": "0x1D9204B8",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemSpring",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemTimeCokebomb",
+      "stamp": "0x40B706F6",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemTimeCokebomb",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemTimeInfectedBomb",
+      "stamp": "0x60300876",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemTimeInfectedBomb",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemTimebomb",
+      "stamp": "0x27CB0574",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemTimebomb",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemUfo",
+      "stamp": "0x1095036F",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemUfo",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemWaterMine",
+      "stamp": "0x2D8405D1",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemWaterMine",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemWaterbomb",
+      "stamp": "0x2DE505E8",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemWaterbomb",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoItemWaterfly",
+      "stamp": "0x280F0593",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoItemWaterfly",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoKart",
+      "stamp": "0x077C0248",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoKart",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoLucci",
+      "stamp": "0x0A3302A6",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoLucci",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoNetKart",
+      "stamp": "0x1062036F",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoNetKart",
+        "GoKart",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoPlayKart",
+      "stamp": "0x146B03DE",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoPlayKart",
+        "GoKart",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoShadowKart",
+      "stamp": "0x1D5704AE",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoShadowKart",
+        "GoKart",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoTargetKart",
+      "stamp": "0x1D7404AF",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoTargetKart",
+        "GoPlayKart",
+        "GoKart",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoTeamFlag",
+      "stamp": "0x13FC03B7",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoTeamFlag",
+        "GoItem",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoTrack",
+      "stamp": "0x0A4B02AB",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoTrack",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GoTrackAiKart",
+      "stamp": "0x218704E7",
+      "decoder": "0x0048BF00",
+      "base_classes": [
+        "GoTrackAiKart",
+        "GoPlayKart",
+        "GoKart",
+        "GoObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopAngel",
+      "stamp": "0x0D49030D",
+      "decoder": "0x004AAD20",
+      "base_classes": [
+        "GopAngel",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopAreaUfo",
+      "stamp": "0x145703C9",
+      "decoder": "0x004AC400",
+      "base_classes": [
+        "GopAreaUfo",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopBalloon",
+      "stamp": "0x14A603ED",
+      "decoder": "0x004BC520",
+      "base_classes": [
+        "GopBalloon",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopBanana",
+      "stamp": "0x10900367",
+      "decoder": "0x004AE6D0",
+      "base_classes": [
+        "GopBanana",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopCloud",
+      "stamp": "0x0D7B031D",
+      "decoder": "0x004B06B0",
+      "base_classes": [
+        "GopCloud",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopCloudBlack",
+      "stamp": "0x225A04FA",
+      "decoder": "0x004B06B0",
+      "base_classes": [
+        "GopCloudBlack",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopCokeRocket",
+      "stamp": "0x22610510",
+      "decoder": "0x004B63C0",
+      "base_classes": [
+        "GopCokeRocket",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopCokebomb",
+      "stamp": "0x19000448",
+      "decoder": "0x004DD060",
+      "base_classes": [
+        "GopCokebomb",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopCube",
+      "stamp": "0x0A4F02A5",
+      "decoder": "0x004B79A0",
+      "base_classes": [
+        "GopCube",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopDevil",
+      "stamp": "0x0D69031A",
+      "decoder": "0x004B8E20",
+      "base_classes": [
+        "GopDevil",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopDrmad",
+      "stamp": "0x0D6A030E",
+      "decoder": "0x004B8E20",
+      "base_classes": [
+        "GopDrmad",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopEmp",
+      "stamp": "0x07AE0248",
+      "decoder": "0x004BAB80",
+      "base_classes": [
+        "GopEmp",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopForceZone",
+      "stamp": "0x1DC604B1",
+      "decoder": "0x004BBBC0",
+      "base_classes": [
+        "GopForceZone",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopGhost",
+      "stamp": "0x0D8B032B",
+      "decoder": "0x004BC520",
+      "base_classes": [
+        "GopGhost",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopHeadBand",
+      "stamp": "0x17FB040D",
+      "decoder": "0x004BDEF0",
+      "base_classes": [
+        "GopHeadBand",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopInfectedBomb",
+      "stamp": "0x2DC105C8",
+      "decoder": "0x004BFEE0",
+      "base_classes": [
+        "GopInfectedBomb",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopLucci",
+      "stamp": "0x0D890316",
+      "decoder": "0x004BC520",
+      "base_classes": [
+        "GopLucci",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopMagnet",
+      "stamp": "0x10DE0382",
+      "decoder": "0x004C2080",
+      "base_classes": [
+        "GopMagnet",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopMine",
+      "stamp": "0x0A6B02AF",
+      "decoder": "0x004C42B0",
+      "base_classes": [
+        "GopMine",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopRocket",
+      "stamp": "0x1129038E",
+      "decoder": "0x004B63C0",
+      "base_classes": [
+        "GopRocket",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopRollingCokebomb",
+      "stamp": "0x42E4071F",
+      "decoder": "0x004CF150",
+      "base_classes": [
+        "GopRollingCokebomb",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopRollingbomb",
+      "stamp": "0x2954059D",
+      "decoder": "0x004CF150",
+      "base_classes": [
+        "GopRollingbomb",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopShield",
+      "stamp": "0x1110037F",
+      "decoder": "0x004CFC00",
+      "base_classes": [
+        "GopShield",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopSiren",
+      "stamp": "0x0DB20327",
+      "decoder": "0x004D0AC0",
+      "base_classes": [
+        "GopSiren",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopSpring",
+      "stamp": "0x116F0399",
+      "decoder": "0x004D41D0",
+      "base_classes": [
+        "GopSpring",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopTeamFlag",
+      "stamp": "0x18A20427",
+      "decoder": "0x004E2820",
+      "base_classes": [
+        "GopTeamFlag",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopTimeCokebomb",
+      "stamp": "0x2DDA05D7",
+      "decoder": "0x004D62B0",
+      "base_classes": [
+        "GopTimeCokebomb",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopTimeInfectedBomb",
+      "stamp": "0x48D70757",
+      "decoder": "0x004CFC00",
+      "base_classes": [
+        "GopTimeInfectedBomb",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopTimebomb",
+      "stamp": "0x196A0455",
+      "decoder": "0x004D62B0",
+      "base_classes": [
+        "GopTimebomb",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopUfo",
+      "stamp": "0x07CF0250",
+      "decoder": "0x004DB200",
+      "base_classes": [
+        "GopUfo",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopWaterMine",
+      "stamp": "0x1E0404B2",
+      "decoder": "0x004E07F0",
+      "base_classes": [
+        "GopWaterMine",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopWaterbomb",
+      "stamp": "0x1E6504C9",
+      "decoder": "0x004DD060",
+      "base_classes": [
+        "GopWaterbomb",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GopWaterfly",
+      "stamp": "0x19AE0474",
+      "decoder": "0x004DEDF0",
+      "base_classes": [
+        "GopWaterfly",
+        "GopBase",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrChangeTeamPacket",
+      "stamp": "0x3F8F06DE",
+      "decoder": "0x0040A280",
+      "base_classes": [
+        "GrChangeTeamPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrChangeTrackPacket",
+      "stamp": "0x4734074C",
+      "decoder": "0x00409D00",
+      "base_classes": [
+        "GrChangeTrackPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrCommandLeavePacket",
+      "stamp": "0x4FC007BD",
+      "decoder": "0x004064D0",
+      "base_classes": [
+        "GrCommandLeavePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrCommandStartPacket",
+      "stamp": "0x50EC07DE",
+      "decoder": "0x0040A7C0",
+      "base_classes": [
+        "GrCommandStartPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrFirstRequestPacket",
+      "stamp": "0x52900802",
+      "decoder": "0x004064D0",
+      "base_classes": [
+        "GrFirstRequestPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrForceRiderDataPacket",
+      "stamp": "0x5F7A0870",
+      "decoder": "0x0040A0E0",
+      "base_classes": [
+        "GrForceRiderDataPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrReplyClosePacket",
+      "stamp": "0x420E0713",
+      "decoder": "0x0040A280",
+      "base_classes": [
+        "GrReplyClosePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrReplyKickPacket",
+      "stamp": "0x3A92069F",
+      "decoder": "0x0040A280",
+      "base_classes": [
+        "GrReplyKickPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrReplyReadyGrandprixPacket",
+      "stamp": "0x94450AC1",
+      "decoder": "0x0040A280",
+      "base_classes": [
+        "GrReplyReadyGrandprixPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrReplySetSlotStatePacket",
+      "stamp": "0x7F9E09EC",
+      "decoder": "0x0040A280",
+      "base_classes": [
+        "GrReplySetSlotStatePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrReplyStartPacket",
+      "stamp": "0x42F1072B",
+      "decoder": "0x0040A3E0",
+      "base_classes": [
+        "GrReplyStartPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrRequestClosePacket",
+      "stamp": "0x525E07F0",
+      "decoder": "0x0040A0E0",
+      "base_classes": [
+        "GrRequestClosePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrRequestKickPacket",
+      "stamp": "0x4A05077C",
+      "decoder": "0x0040A3E0",
+      "base_classes": [
+        "GrRequestKickPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrRequestReadyGrandprixPacket",
+      "stamp": "0xAC5A0B9E",
+      "decoder": "0x004064D0",
+      "base_classes": [
+        "GrRequestReadyGrandprixPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrRequestSetSlotStatePacket",
+      "stamp": "0x95F90AC9",
+      "decoder": "0x0040A3E0",
+      "base_classes": [
+        "GrRequestSetSlotStatePacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrRequestStartPacket",
+      "stamp": "0x53410808",
+      "decoder": "0x004064D0",
+      "base_classes": [
+        "GrRequestStartPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrRiderEchoPacket",
+      "stamp": "0x395F0686",
+      "decoder": "0x0040C020",
+      "base_classes": [
+        "GrRiderEchoPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrRiderEventPacket",
+      "stamp": "0x41540709",
+      "decoder": "0x0040A3E0",
+      "base_classes": [
+        "GrRiderEventPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrRiderTalkPacket",
+      "stamp": "0x39E70693",
+      "decoder": "0x0040BDF0",
+      "base_classes": [
+        "GrRiderTalkPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrSessionDataPacket",
+      "stamp": "0x498E076F",
+      "decoder": "0x00408560",
+      "base_classes": [
+        "GrSessionDataPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrSlotDataPacket",
+      "stamp": "0x337C062D",
+      "decoder": "0x004088F0",
+      "base_classes": [
+        "GrSlotDataPacket",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Graduation",
+      "stamp": "0x1586040E",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::Graduation",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrandprixReadyStage",
+      "stamp": "0x4B940798",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GrandprixReadyStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GrandprixSelectStage",
+      "stamp": "0x53CC0803",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GrandprixSelectStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "GridSelector",
+      "stamp": "0x1DEC04C7",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "GridSelector",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "IconButton",
+      "stamp": "0x151C0405",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::IconButton",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ImageBoard",
+      "stamp": "0x145703CB",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::ImageBoard",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ImageButton",
+      "stamp": "0x1916045F",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::ImageButton",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ImageCheckButton",
+      "stamp": "0x3308063D",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::ImageCheckButton",
+        "the::ICheckButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "IntTontroller",
+      "stamp": "0x24AB0560",
+      "decoder": "0x006A5C10",
+      "base_classes": [
+        "the::IntTontroller",
+        "the::Tontroller",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "IntersectRect",
+      "stamp": "0x246F053F",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::IntersectRect",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ItemIndiGameStage",
+      "stamp": "0x39E20681",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ItemIndiGameStage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ItemSlot",
+      "stamp": "0x0DD50331",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ItemSlot",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ItemTeamGameStage",
+      "stamp": "0x3A0C0684",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ItemTeamGameStage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ItemWindow",
+      "stamp": "0x15610407",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ItemWindow",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartCard",
+      "stamp": "0x0D66030C",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "KartCard",
+        "FocusCard",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartReCameraman",
+      "stamp": "0x2D5605CE",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "KartReCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord",
+      "stamp": "0x151903F1",
+      "decoder": "0x004ECC90",
+      "base_classes": [
+        "KartRecord",
+        "ShadowKartRecord",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord2",
+      "stamp": "0x193C0423",
+      "decoder": "0x004ED820",
+      "base_classes": [
+        "KartRecord2",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord3",
+      "stamp": "0x193D0424",
+      "decoder": "0x004F0670",
+      "base_classes": [
+        "KartRecord3",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord3Header",
+      "stamp": "0x39AA066D",
+      "decoder": "0x004EFF90",
+      "base_classes": [
+        "KartRecord3Header",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord4",
+      "stamp": "0x193E0425",
+      "decoder": "0x004F0670",
+      "base_classes": [
+        "KartRecord4",
+        "KartRecord3",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord4Header",
+      "stamp": "0x39B1066E",
+      "decoder": "0x004F0900",
+      "base_classes": [
+        "KartRecord4Header",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord5",
+      "stamp": "0x193F0426",
+      "decoder": "0x004F0670",
+      "base_classes": [
+        "KartRecord5",
+        "KartRecord4",
+        "KartRecord3",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord5Header",
+      "stamp": "0x39B8066F",
+      "decoder": "0x004F1160",
+      "base_classes": [
+        "KartRecord5Header",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord6",
+      "stamp": "0x19400427",
+      "decoder": "0x004F0670",
+      "base_classes": [
+        "KartRecord6",
+        "KartRecord5",
+        "KartRecord4",
+        "KartRecord3",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "KartRecord6Header",
+      "stamp": "0x39BF0670",
+      "decoder": "0x004F19A0",
+      "base_classes": [
+        "KartRecord6Header",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Label",
+      "stamp": "0x055C01E0",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::Label",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LicenseCard",
+      "stamp": "0x1925043D",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "LicenseCard",
+        "FocusCard",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "List",
+      "stamp": "0x03C5019C",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::List",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoCheckPasswordReplyPacket",
+      "stamp": "0x88590A50",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "LoCheckPasswordReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoCheckPasswordRequestPacket",
+      "stamp": "0x9EBE0B2D",
+      "decoder": "0x00407AA0",
+      "base_classes": [
+        "LoCheckPasswordRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoCheckSsnReplyPacket",
+      "stamp": "0x57CB0831",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "LoCheckSsnReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoCheckSsnRequestPacket",
+      "stamp": "0x69F2090E",
+      "decoder": "0x00407AA0",
+      "base_classes": [
+        "LoCheckSsnRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoPingReplyPacket",
+      "stamp": "0x3ABB06AD",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "LoPingReplyPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoPingRequestPacket",
+      "stamp": "0x49DA078A",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "LoPingRequestPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRpEventTempRewardPacket",
+      "stamp": "0x7DCD09D2",
+      "decoder": "0x00414FB0",
+      "base_classes": [
+        "LoRpEventTempRewardPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRpGetRiderItemPacket",
+      "stamp": "0x5F71087A",
+      "decoder": "0x00413DD0",
+      "base_classes": [
+        "LoRpGetRiderItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRpGetRiderPacket",
+      "stamp": "0x401406EB",
+      "decoder": "0x00412880",
+      "base_classes": [
+        "LoRpGetRiderPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRpNewRiderPacket",
+      "stamp": "0x409A06F5",
+      "decoder": "0x00401AD0",
+      "base_classes": [
+        "LoRpNewRiderPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRpSetRiderMarkPacket",
+      "stamp": "0x60200882",
+      "decoder": "0x00415930",
+      "base_classes": [
+        "LoRpSetRiderMarkPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqAddLucciPacket",
+      "stamp": "0x3EE006CF",
+      "decoder": "0x00419900",
+      "base_classes": [
+        "LoRqAddLucciPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqAddRacingTimePacket",
+      "stamp": "0x668208C2",
+      "decoder": "0x00413A10",
+      "base_classes": [
+        "LoRqAddRacingTimePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqCheckItemPacket",
+      "stamp": "0x46D00743",
+      "decoder": "0x004145A0",
+      "base_classes": [
+        "LoRqCheckItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqCheckReplayItemPacket",
+      "stamp": "0x7B5E09B0",
+      "decoder": "0x00414860",
+      "base_classes": [
+        "LoRqCheckReplayItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqDecLucciPacket",
+      "stamp": "0x3F0B06D2",
+      "decoder": "0x00419900",
+      "base_classes": [
+        "LoRqDecLucciPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqEventTempRewardPacket",
+      "stamp": "0x7DE309D3",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "LoRqEventTempRewardPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqExpireItemPacket",
+      "stamp": "0x50CF07D2",
+      "decoder": "0x00415250",
+      "base_classes": [
+        "LoRqExpireItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqGetRiderItemPacket",
+      "stamp": "0x5F84087B",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "LoRqGetRiderItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqGetRiderPacket",
+      "stamp": "0x402306EC",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "LoRqGetRiderPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqNewRiderPacket",
+      "stamp": "0x40A906F6",
+      "decoder": "0x00413090",
+      "base_classes": [
+        "LoRqNewRiderPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqSetRiderItemOnPacket",
+      "stamp": "0x72340944",
+      "decoder": "0x00414BF0",
+      "base_classes": [
+        "LoRqSetRiderItemOnPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqSetRiderMarkPacket",
+      "stamp": "0x60330883",
+      "decoder": "0x00416F30",
+      "base_classes": [
+        "LoRqSetRiderMarkPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqStartSinglePacket",
+      "stamp": "0x59C70846",
+      "decoder": "0x004133D0",
+      "base_classes": [
+        "LoRqStartSinglePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqUpdateCbPacket",
+      "stamp": "0x405206DE",
+      "decoder": "0x00413650",
+      "base_classes": [
+        "LoRqUpdateCbPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LoRqUseItemPacket",
+      "stamp": "0x39E50692",
+      "decoder": "0x004154F0",
+      "base_classes": [
+        "LoRqUseItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LobbyStage",
+      "stamp": "0x153803EC",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "LobbyStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "LogoStage",
+      "stamp": "0x11540385",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "LogoStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "MainMenuStage",
+      "stamp": "0x22A6050E",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "MainMenuStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "MenuButton",
+      "stamp": "0x157F0411",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "MenuButton",
+        "the::IconButton",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Messenger",
+      "stamp": "0x11D603A9",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "Messenger",
+        "the::CaptionWindow",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback",
+        "CNMEventHandler",
+        "StateButtonEvent"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Minimap",
+      "stamp": "0x0AD402CB",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "Minimap",
+        "the::RenderPanel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "MorphTontroller",
+      "stamp": "0x30E9063B",
+      "decoder": "0x006A4A70",
+      "base_classes": [
+        "the::MorphTontroller",
+        "the::Tontroller",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "MotionBlur",
+      "stamp": "0x15D0040B",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::MotionBlur",
+        "the::SceneEffect",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "MotionBlurParam",
+      "stamp": "0x2FA005FC",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::MotionBlurParam",
+        "the::SceneEffectParam",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "MsrFriendList",
+      "stamp": "0x23490526",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "MsrFriendList",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback",
+        "StateButtonEvent",
+        "FriendItemClickEvent"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "MsrInviteFriendList",
+      "stamp": "0x4B070795",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "MsrInviteFriendList",
+        "the::CaptionWindow",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback",
+        "StateButtonEvent",
+        "FriendItemClickEvent"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "MsrStateButton",
+      "stamp": "0x299705AF",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "MsrStateButton",
+        "StateButton",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "MsrTabButton",
+      "stamp": "0x1DF804C5",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "MsrTabButton",
+        "StateButton",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "MtlProperty",
+      "stamp": "0x1A560492",
+      "decoder": "0x006B0BA0",
+      "base_classes": [
+        "the::MtlProperty",
+        "the::RenderProperty",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "NewHotMark",
+      "stamp": "0x14CD03E0",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "NewHotMark",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "NewRiderStage",
+      "stamp": "0x23080514",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "NewRiderStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ObserverGameStage",
+      "stamp": "0x3C6406B6",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ObserverGameStage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ObserverReadyStage",
+      "stamp": "0x44270731",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ObserverReadyStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "OggInputSource",
+      "stamp": "0x2906059E",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::OggInputSource",
+        "the::BasicSource",
+        "the::SoundSource",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "OutlineFilterFont",
+      "stamp": "0x3D5D06DD",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::OutlineFilterFont",
+        "the::Font",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PRSTontroller",
+      "stamp": "0x224B052A",
+      "decoder": "0x006A17E0",
+      "base_classes": [
+        "the::PRSTontroller",
+        "the::Tontroller",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "Panel",
+      "stamp": "0x059401F0",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ParticleTontroller",
+      "stamp": "0x44FB0769",
+      "decoder": "0x006A72B0",
+      "base_classes": [
+        "the::ParticleTontroller",
+        "the::Tontroller",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "PathTontroller",
+      "stamp": "0x2A0705C2",
+      "decoder": "0x006A3CB0",
+      "base_classes": [
+        "the::PathTontroller",
+        "the::Tontroller",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "PcCafeMessage",
+      "stamp": "0x20F704E7",
+      "decoder": "0x00408000",
+      "base_classes": [
+        "PcCafeMessage",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PcFirstMessage",
+      "stamp": "0x282B0580",
+      "decoder": "0x0040F5B0",
+      "base_classes": [
+        "PcFirstMessage",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PcGameRequestRelay",
+      "stamp": "0x40D10713",
+      "decoder": "0x0040A3E0",
+      "base_classes": [
+        "PcGameRequestRelay",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PcSlaveNotice",
+      "stamp": "0x228E0510",
+      "decoder": "0x00407AA0",
+      "base_classes": [
+        "PcSlaveNotice",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PinObject",
+      "stamp": "0x10EF037E",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "PinObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PlaneCheckButton",
+      "stamp": "0x33C4064A",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::PlaneCheckButton",
+        "the::ICheckButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PopupMenu",
+      "stamp": "0x11FA03A9",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::PopupMenu",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqChannelMovein",
+      "stamp": "0x2DD605E8",
+      "decoder": "0x004011F0",
+      "base_classes": [
+        "PqChannelMovein",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqChannelSwitch",
+      "stamp": "0x2E0905EC",
+      "decoder": "0x00403C70",
+      "base_classes": [
+        "PqChannelSwitch",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqGameReportMyBadUdp",
+      "stamp": "0x4FE607AD",
+      "decoder": "0x004064D0",
+      "base_classes": [
+        "PqGameReportMyBadUdp",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqGetRiderInfo",
+      "stamp": "0x27770563",
+      "decoder": "0x004066D0",
+      "base_classes": [
+        "PqGetRiderInfo",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqLogin",
+      "stamp": "0x0A8302BA",
+      "decoder": "0x004117D0",
+      "base_classes": [
+        "PqLogin",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqReportMachineInfo",
+      "stamp": "0x4A69077E",
+      "decoder": "0x00412510",
+      "base_classes": [
+        "PqReportMachineInfo",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqShopCashPage",
+      "stamp": "0x27CE0557",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "PqShopCashPage",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqSlaveCommand",
+      "stamp": "0x2864057B",
+      "decoder": "0x00407AA0",
+      "base_classes": [
+        "PqSlaveCommand",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqUdpEcho",
+      "stamp": "0x10AF0369",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "the::PqUdpEcho",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqUdpTimeSync",
+      "stamp": "0x22D70516",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "the::PqUdpTimeSync",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqWhereAmI",
+      "stamp": "0x14BB03B3",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "PqWhereAmI",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PqWhereIsRider",
+      "stamp": "0x281C056E",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "PqWhereIsRider",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrChannelMoveIn",
+      "stamp": "0x2DA405C9",
+      "decoder": "0x00401AD0",
+      "base_classes": [
+        "PrChannelMoveIn",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrChannelSwitch",
+      "stamp": "0x2E1705ED",
+      "decoder": "0x00403EA0",
+      "base_classes": [
+        "PrChannelSwitch",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrGameReportMyBadUdp",
+      "stamp": "0x4FF907AE",
+      "decoder": "0x0040A280",
+      "base_classes": [
+        "PrGameReportMyBadUdp",
+        "GamePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrGetRiderInfo",
+      "stamp": "0x27840564",
+      "decoder": "0x00406A50",
+      "base_classes": [
+        "PrGetRiderInfo",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrLogin",
+      "stamp": "0x0A8902BB",
+      "decoder": "0x00411D80",
+      "base_classes": [
+        "PrLogin",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrReportMachineInfo",
+      "stamp": "0x4A7B077F",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "PrReportMachineInfo",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrShopCashPage",
+      "stamp": "0x27DB0558",
+      "decoder": "0x00416130",
+      "base_classes": [
+        "PrShopCashPage",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrUdpEcho",
+      "stamp": "0x10B7036A",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "the::PrUdpEcho",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrUdpTimeSync",
+      "stamp": "0x22E30517",
+      "decoder": "0x0070E790",
+      "base_classes": [
+        "the::PrUdpTimeSync",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrWhereAmI",
+      "stamp": "0x14C403B4",
+      "decoder": "0x00407820",
+      "base_classes": [
+        "PrWhereAmI",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PrWhereIsRider",
+      "stamp": "0x2829056F",
+      "decoder": "0x00407490",
+      "base_classes": [
+        "PrWhereIsRider",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "PromoteWindow",
+      "stamp": "0x2509055E",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "PromoteWindow",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "RankList",
+      "stamp": "0x0DA70328",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "RankList",
+        "the::Container",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ReBalloon",
+      "stamp": "0x1083037E",
+      "decoder": "0x006BB490",
+      "base_classes": [
+        "the::ReBalloon",
+        "the::ReToonRigid",
+        "the::ReToon",
+        "the::ReRenderee",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::Renderee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReBillboard",
+      "stamp": "0x189F0442",
+      "decoder": "0x006B7A20",
+      "base_classes": [
+        "the::ReBillboard",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReCamera",
+      "stamp": "0x0CF20300",
+      "decoder": "0x006B9A30",
+      "base_classes": [
+        "the::ReCamera",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReCameraman",
+      "stamp": "0x1869043C",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "ReCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ReCharacter",
+      "stamp": "0x186F0444",
+      "decoder": "0x006D6F10",
+      "base_classes": [
+        "the::ReCharacter",
+        "the::ReToon",
+        "the::ReRenderee",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::Renderee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReHeadBand",
+      "stamp": "0x1369039E",
+      "decoder": "0x0061F7A0",
+      "base_classes": [
+        "ReHeadBand",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReKart",
+      "stamp": "0x078C0249",
+      "decoder": "0x006D9110",
+      "base_classes": [
+        "the::ReKart",
+        "the::ReToon",
+        "the::ReRenderee",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::Renderee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReParticleEmitter",
+      "stamp": "0x3B3506C5",
+      "decoder": "0x006BA5D0",
+      "base_classes": [
+        "the::ReParticleEmitter",
+        "the::ReRenderee",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::Renderee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReSandEffect",
+      "stamp": "0x1C9F048A",
+      "decoder": "0x00642710",
+      "base_classes": [
+        "ReSandEffect",
+        "ReDustEffect",
+        "ReEffect",
+        "the::ReRenderee",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::Renderee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReToonRigid",
+      "stamp": "0x192A0446",
+      "decoder": "0x006BB490",
+      "base_classes": [
+        "the::ReToonRigid",
+        "the::ReToon",
+        "the::ReRenderee",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::Renderee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReToonSkinned",
+      "stamp": "0x23330523",
+      "decoder": "0x006BC400",
+      "base_classes": [
+        "the::ReToonSkinned",
+        "the::ReToon",
+        "the::ReRenderee",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::Renderee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReTriList",
+      "stamp": "0x10D40382",
+      "decoder": "0x006B8070",
+      "base_classes": [
+        "the::ReTriList",
+        "the::ReGeometry",
+        "the::ReRenderee",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::Renderee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "ReTriStrip",
+      "stamp": "0x14FC03F8",
+      "decoder": "0x006B8FF0",
+      "base_classes": [
+        "the::ReTriStrip",
+        "the::ReGeometry",
+        "the::ReRenderee",
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::Renderee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "Relement",
+      "stamp": "0x0E07033C",
+      "decoder": "0x0061F7A0",
+      "base_classes": [
+        "the::Relement",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "RenderPanel",
+      "stamp": "0x19790450",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::RenderPanel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ReplayReadyStage",
+      "stamp": "0x35860656",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ReplayReadyStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ReplaySelectStage",
+      "stamp": "0x3C7C06C1",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ReplaySelectStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ReplayStage",
+      "stamp": "0x1A0A0461",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ReplayStage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Rider",
+      "stamp": "0x05A601F6",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "Rider",
+        "the::RenderPanel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "RiderCard",
+      "stamp": "0x10F50370",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "RiderCard",
+        "FocusCard",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "RoomSlot",
+      "stamp": "0x0E36033F",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "RoomSlot",
+        "RoomSlotBase",
+        "StateButtonWide",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SceneEffect",
+      "stamp": "0x18CC043B",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::SceneEffect",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SceneEffectManager",
+      "stamp": "0x40E506F6",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::SceneEffectManager",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SceneEffectParam",
+      "stamp": "0x338C062C",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::SceneEffectParam",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ScrollBar",
+      "stamp": "0x11810384",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::ScrollBar",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ShadowFilterFont",
+      "stamp": "0x35410663",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::ShadowFilterFont",
+        "the::Font",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ShadowKartRecord",
+      "stamp": "0x35140657",
+      "decoder": "0x004ECC90",
+      "base_classes": [
+        "ShadowKartRecord",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ShopCard",
+      "stamp": "0x0DB10314",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ShopCard",
+        "FocusCard",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ShopItemInfoCard",
+      "stamp": "0x3489062F",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ShopItemInfoCard",
+        "the::Container",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ShopPreview",
+      "stamp": "0x1A31047C",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ShopPreview",
+        "the::RenderPanel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ShopStage",
+      "stamp": "0x1199038E",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "ShopStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SideCameraman",
+      "stamp": "0x2252050A",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "SideCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SineWaveSource",
+      "stamp": "0x29120593",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::SineWaveSource",
+        "the::BasicSource",
+        "the::SoundSource",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SmoothSequence",
+      "stamp": "0x2A8F05B3",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::SmoothSequence",
+        "the::JiKeyframeInstance",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SoftSurroundCameraman",
+      "stamp": "0x5DA40883",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "SoftSurroundCameraman",
+        "SurroundCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRepBuyItemPacket",
+      "stamp": "0x415B0701",
+      "decoder": "0x00416750",
+      "base_classes": [
+        "SpRepBuyItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRepBuyUsingCouponPacket",
+      "stamp": "0x7F2009EC",
+      "decoder": "0x004AAC60",
+      "base_classes": [
+        "SpRepBuyUsingCouponPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRepDeleteGiftPacket",
+      "stamp": "0x57CD081F",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "SpRepDeleteGiftPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRepEnterShopPacket",
+      "stamp": "0x511807DA",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "SpRepEnterShopPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRepGiveGiftPacket",
+      "stamp": "0x48140757",
+      "decoder": "0x004AAC60",
+      "base_classes": [
+        "SpRepGiveGiftPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRepLeaveShopPacket",
+      "stamp": "0x504907C9",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "SpRepLeaveShopPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRepReceiveGiftPacket",
+      "stamp": "0x6105088F",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "SpRepReceiveGiftPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpReqBuyItemPacket",
+      "stamp": "0x41690702",
+      "decoder": "0x004AAC60",
+      "base_classes": [
+        "SpReqBuyItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpReqBuyUsingCouponPacket",
+      "stamp": "0x7F3509ED",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "SpReqBuyUsingCouponPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpReqDeleteGiftPacket",
+      "stamp": "0x57DE0820",
+      "decoder": "0x00416F30",
+      "base_classes": [
+        "SpReqDeleteGiftPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpReqEnterShopPacket",
+      "stamp": "0x512807DB",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "SpReqEnterShopPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpReqGiveGiftPacket",
+      "stamp": "0x48230758",
+      "decoder": "0x00416AD0",
+      "base_classes": [
+        "SpReqGiveGiftPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpReqLeaveShopPacket",
+      "stamp": "0x505907CA",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "SpReqLeaveShopPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpReqReceiveGiftPacket",
+      "stamp": "0x61170890",
+      "decoder": "0x00416F30",
+      "base_classes": [
+        "SpReqReceiveGiftPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpBuyInitialPacket",
+      "stamp": "0x50FE07D7",
+      "decoder": "0x00417470",
+      "base_classes": [
+        "SpRpBuyInitialPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpCheckGetStockPacket",
+      "stamp": "0x684A08DF",
+      "decoder": "0x00417750",
+      "base_classes": [
+        "SpRpCheckGetStockPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpDuplicatedItemPacket",
+      "stamp": "0x7497096B",
+      "decoder": "0x00417A90",
+      "base_classes": [
+        "SpRpDuplicatedItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpGetGiftListIncomingPacket",
+      "stamp": "0xA7190B57",
+      "decoder": "0x004182D0",
+      "base_classes": [
+        "SpRpGetGiftListIncomingPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpGetGiftListReceivedPacket",
+      "stamp": "0xA6A40B4A",
+      "decoder": "0x00418E50",
+      "base_classes": [
+        "SpRpGetGiftListReceivedPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpGetGiftListSendPacket",
+      "stamp": "0x7BB309AD",
+      "decoder": "0x00418E50",
+      "base_classes": [
+        "SpRpGetGiftListSendPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpQueryCoupon",
+      "stamp": "0x2F0D060F",
+      "decoder": "0x004194A0",
+      "base_classes": [
+        "SpRpQueryCoupon",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpRemainCashPacket",
+      "stamp": "0x4FDB07B8",
+      "decoder": "0x004171F0",
+      "base_classes": [
+        "SpRpRemainCashPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpRequestFreeItemPacket",
+      "stamp": "0x7F1709D7",
+      "decoder": "0x00417750",
+      "base_classes": [
+        "SpRpRequestFreeItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpUpgradePacket",
+      "stamp": "0x3AFF06A5",
+      "decoder": "0x00419F20",
+      "base_classes": [
+        "SpRpUpgradePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRpUseCoupon",
+      "stamp": "0x22E20526",
+      "decoder": "0x00419900",
+      "base_classes": [
+        "SpRpUseCoupon",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqBuyInitialPacket",
+      "stamp": "0x510F07D8",
+      "decoder": "0x00407AA0",
+      "base_classes": [
+        "SpRqBuyInitialPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqCheckGetStockPacket",
+      "stamp": "0x685E08E0",
+      "decoder": "0x00417630",
+      "base_classes": [
+        "SpRqCheckGetStockPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqDuplicatedItemPacket",
+      "stamp": "0x74AC096C",
+      "decoder": "0x00417630",
+      "base_classes": [
+        "SpRqDuplicatedItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqGetGiftListIncomingPacket",
+      "stamp": "0xA7330B58",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "SpRqGetGiftListIncomingPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqGetGiftListReceivedPacket",
+      "stamp": "0xA6BE0B4B",
+      "decoder": "0x004AAC60",
+      "base_classes": [
+        "SpRqGetGiftListReceivedPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqGetGiftListSendPacket",
+      "stamp": "0x7BC909AE",
+      "decoder": "0x004AAC60",
+      "base_classes": [
+        "SpRqGetGiftListSendPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqQueryCoupon",
+      "stamp": "0x2F190610",
+      "decoder": "0x004192A0",
+      "base_classes": [
+        "SpRqQueryCoupon",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqRemainCashPacket",
+      "stamp": "0x4FEC07B9",
+      "decoder": "0x006D09A0",
+      "base_classes": [
+        "SpRqRemainCashPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqRequestFreeItemPacket",
+      "stamp": "0x7F2D09D8",
+      "decoder": "0x0041A200",
+      "base_classes": [
+        "SpRqRequestFreeItemPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqUpgradePacket",
+      "stamp": "0x3B0D06A6",
+      "decoder": "0x00419AE0",
+      "base_classes": [
+        "SpRqUpgradePacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpRqUseCoupon",
+      "stamp": "0x22EC0527",
+      "decoder": "0x004192A0",
+      "base_classes": [
+        "SpRqUseCoupon",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpacingSource",
+      "stamp": "0x23E40536",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::SpacingSource",
+        "the::SoundSource",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpeedIndiGameStage",
+      "stamp": "0x40E106E3",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "SpeedIndiGameStage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpeedTeamGameStage",
+      "stamp": "0x410B06E6",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "SpeedTeamGameStage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SpotCameraman",
+      "stamp": "0x23B5052B",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "SpotCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "StartButton",
+      "stamp": "0x1A8B048A",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "StartButton",
+        "the::IconButton",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "StartMenu",
+      "stamp": "0x11D603A3",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "StartMenu",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "StateButton",
+      "stamp": "0x1A32047D",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "StateButton",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "StateButtonWide",
+      "stamp": "0x2FEA0606",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "StateButtonWide",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "StressMirror",
+      "stamp": "0x1FE704FF",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "StressMirror",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "SurroundCameraman",
+      "stamp": "0x3E6F06E7",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "SurroundCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TableItem",
+      "stamp": "0x10E20377",
+      "decoder": "0x0041C770",
+      "base_classes": [
+        "TableItem",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TableStock",
+      "stamp": "0x150003EC",
+      "decoder": "0x0041B240",
+      "base_classes": [
+        "TableStock",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TableStockCard",
+      "stamp": "0x28270566",
+      "decoder": "0x0041A600",
+      "base_classes": [
+        "TableStockCard",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TableStockItem",
+      "stamp": "0x2867057B",
+      "decoder": "0x0041BE70",
+      "base_classes": [
+        "TableStockItem",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TexProperty",
+      "stamp": "0x1A790496",
+      "decoder": "0x006B2390",
+      "base_classes": [
+        "the::TexProperty",
+        "the::RenderProperty",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TextButton",
+      "stamp": "0x160E0421",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TimeAttackReadyStage",
+      "stamp": "0x513807D0",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "TimeAttackReadyStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TimeAttackSelectStage",
+      "stamp": "0x59A8083B",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "TimeAttackSelectStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TimeAttackStage",
+      "stamp": "0x2E5A05DB",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "TimeAttackStage",
+        "GameStage",
+        "StageEx",
+        "Stage",
+        "the::WindowGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::TrackService",
+        "GoEventService"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TimeSyncPacket",
+      "stamp": "0x28D40584",
+      "decoder": "0x0041D240",
+      "base_classes": [
+        "TimeSyncPacket",
+        "the::Packet",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToBlackPlane",
+      "stamp": "0x1CF80490",
+      "decoder": "0x006E0490",
+      "base_classes": [
+        "the::ToBlackPlane",
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToDummy",
+      "stamp": "0x0AA802CF",
+      "decoder": "0x006E0180",
+      "base_classes": [
+        "the::ToDummy",
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToEventMesh",
+      "stamp": "0x195B0452",
+      "decoder": "0x006E1080",
+      "base_classes": [
+        "the::ToEventMesh",
+        "the::ToMesh",
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToItemCube",
+      "stamp": "0x14B603D1",
+      "decoder": "0x006E38B0",
+      "base_classes": [
+        "the::ToItemCube",
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToLucci",
+      "stamp": "0x0A8E02B3",
+      "decoder": "0x006E38B0",
+      "base_classes": [
+        "the::ToLucci",
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToMesh",
+      "stamp": "0x07D40250",
+      "decoder": "0x006E0B70",
+      "base_classes": [
+        "the::ToMesh",
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToMinimap",
+      "stamp": "0x1140038E",
+      "decoder": "0x006E3340",
+      "base_classes": [
+        "the::ToMinimap",
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToMovableObject",
+      "stamp": "0x2E6105E0",
+      "decoder": "0x006E3BD0",
+      "base_classes": [
+        "the::ToMovableObject",
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToRoad",
+      "stamp": "0x07DE0249",
+      "decoder": "0x006E13A0",
+      "base_classes": [
+        "the::ToRoad",
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TontrollerGroup",
+      "stamp": "0x31AD0642",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::TontrollerGroup",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ToonProperty",
+      "stamp": "0x1F9C0505",
+      "decoder": "0x006B36B0",
+      "base_classes": [
+        "the::ToonProperty",
+        "the::RenderProperty",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TopCameraman",
+      "stamp": "0x1E0604B8",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "TopCameraman",
+        "GameCameraman",
+        "Cameraman",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TpBoard",
+      "stamp": "0x0A5D02AC",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "TpBoard",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TrackCard",
+      "stamp": "0x110B036F",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "TrackCard",
+        "FocusCard",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TrackContainer",
+      "stamp": "0x28F90598",
+      "decoder": "0x006E4130",
+      "base_classes": [
+        "the::TrackContainer",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TrackObject",
+      "stamp": "0x1953044C",
+      "decoder": "0x006DFE40",
+      "base_classes": [
+        "the::TrackObject",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "TrackThumb",
+      "stamp": "0x156803F5",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "TrackThumb",
+        "FocusCard",
+        "the::Panel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ViewportPanel",
+      "stamp": "0x25190550",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::ViewportPanel",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "VisTontroller",
+      "stamp": "0x250D0567",
+      "decoder": "0x006A2CD0",
+      "base_classes": [
+        "the::VisTontroller",
+        "the::Tontroller",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": true
+    },
+    {
+      "name": "WavInputSource",
+      "stamp": "0x29DC05AF",
+      "decoder": "0x00687CD0",
+      "base_classes": [
+        "the::WavInputSource",
+        "the::BasicSource",
+        "the::SoundSource",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "WideRoomSlot",
+      "stamp": "0x1E4204C8",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "WideRoomSlot",
+        "RoomSlotBase",
+        "StateButtonWide",
+        "the::TextButton",
+        "the::INormalButton",
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "Window",
+      "stamp": "0x08500278",
+      "decoder": "0x00506FB0",
+      "base_classes": [
+        "the::Window",
+        "the::NamedObject",
+        "the::Object",
+        "the::RefPointee",
+        "the::StringBagUser",
+        "the::InterfaceTextureChangedCallback"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "WireProperty",
+      "stamp": "0x1F4B04FC",
+      "decoder": "0x006B3FA0",
+      "base_classes": [
+        "the::WireProperty",
+        "the::RenderProperty",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    },
+    {
+      "name": "ZBufProperty",
+      "stamp": "0x1DE904DC",
+      "decoder": "0x006B3C80",
+      "base_classes": [
+        "the::ZBufProperty",
+        "the::RenderProperty",
+        "the::Object",
+        "the::RefPointee"
+      ],
+      "asset_lineage": false
+    }
+  ]
+}

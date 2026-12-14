@@ -1,0 +1,1232 @@
+{
+  "format": "Slop1s-format-schema-1",
+  "schema_version": "1.0",
+  "complete": false,
+  "scope": "Keyframe streams and native extension class bodies; base scene/object layouts not yet fully machine-specified",
+  "byte_order": "little",
+  "header": {
+    "bytes": 8,
+    "fields": [
+      {
+        "name": "interpolation",
+        "type": "u32",
+        "count": 1,
+        "offset": 0,
+        "bytes": 4
+      },
+      {
+        "name": "count",
+        "type": "u32",
+        "count": 1,
+        "offset": 4,
+        "bytes": 4
+      }
+    ]
+  },
+  "header_scope": "keyframe stream header only; not an object or extension-class header",
+  "records_follow_header": true,
+  "kinds": {
+    "float": {
+      "native_type": 0,
+      "native_modes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "records": {
+        "0": {
+          "bytes": 16,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            },
+            {
+              "name": "left_slope",
+              "type": "f32",
+              "count": 1,
+              "offset": 8,
+              "bytes": 4
+            },
+            {
+              "name": "right_slope",
+              "type": "f32",
+              "count": 1,
+              "offset": 12,
+              "bytes": 4
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "1": {
+          "bytes": 8,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "2": {
+          "bytes": 20,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            },
+            {
+              "name": "coefficients",
+              "type": "f32",
+              "count": 3,
+              "offset": 8,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "3": {
+          "bytes": 8,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            }
+          ],
+          "evidence": "native-reader"
+        }
+      },
+      "special_modes": {}
+    },
+    "int": {
+      "native_type": 5,
+      "native_modes": [
+        3
+      ],
+      "records": {
+        "0": {
+          "bytes": 16,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "i32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            },
+            {
+              "name": "left_slope",
+              "type": "f32",
+              "count": 1,
+              "offset": 8,
+              "bytes": 4
+            },
+            {
+              "name": "right_slope",
+              "type": "f32",
+              "count": 1,
+              "offset": 12,
+              "bytes": 4
+            }
+          ],
+          "evidence": "retained-unverified-compatibility-assumption"
+        },
+        "1": {
+          "bytes": 8,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "i32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            }
+          ],
+          "evidence": "retained-unverified-compatibility-assumption"
+        },
+        "3": {
+          "bytes": 8,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "i32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            }
+          ],
+          "evidence": "native-reader"
+        }
+      },
+      "special_modes": {}
+    },
+    "color": {
+      "native_type": 3,
+      "native_modes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "records": {
+        "0": {
+          "bytes": 16,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "u32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            },
+            {
+              "name": "left_slope",
+              "type": "f32",
+              "count": 1,
+              "offset": 8,
+              "bytes": 4
+            },
+            {
+              "name": "right_slope",
+              "type": "f32",
+              "count": 1,
+              "offset": 12,
+              "bytes": 4
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "1": {
+          "bytes": 8,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "u32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "2": {
+          "bytes": 20,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "u32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            },
+            {
+              "name": "coefficients",
+              "type": "f32",
+              "count": 3,
+              "offset": 8,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "3": {
+          "bytes": 8,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "u32",
+              "count": 1,
+              "offset": 4,
+              "bytes": 4
+            }
+          ],
+          "evidence": "native-reader"
+        }
+      },
+      "special_modes": {}
+    },
+    "visibility": {
+      "native_type": 4,
+      "native_modes": [
+        3
+      ],
+      "records": {
+        "3": {
+          "bytes": 5,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "u8",
+              "count": 1,
+              "offset": 4,
+              "bytes": 1
+            }
+          ],
+          "evidence": "native-reader"
+        }
+      },
+      "special_modes": {}
+    },
+    "position": {
+      "native_type": 1,
+      "native_modes": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "records": {
+        "0": {
+          "bytes": 40,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 3,
+              "offset": 4,
+              "bytes": 12
+            },
+            {
+              "name": "left_slope",
+              "type": "f32",
+              "count": 3,
+              "offset": 16,
+              "bytes": 12
+            },
+            {
+              "name": "right_slope",
+              "type": "f32",
+              "count": 3,
+              "offset": 28,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "1": {
+          "bytes": 16,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 3,
+              "offset": 4,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "2": {
+          "bytes": 28,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 3,
+              "offset": 4,
+              "bytes": 12
+            },
+            {
+              "name": "coefficients",
+              "type": "f32",
+              "count": 3,
+              "offset": 16,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "3": {
+          "bytes": 16,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 3,
+              "offset": 4,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        }
+      },
+      "special_modes": {
+        "5": {
+          "base": {
+            "bytes": 16,
+            "fields": [
+              {
+                "name": "base_time",
+                "type": "u32",
+                "count": 1,
+                "offset": 0,
+                "bytes": 4
+              },
+              {
+                "name": "base_value",
+                "type": "f32",
+                "count": 3,
+                "offset": 4,
+                "bytes": 12
+              }
+            ]
+          },
+          "channels": [
+            "axis0",
+            "axis1",
+            "axis2"
+          ],
+          "channel_type": "float",
+          "outer_count_role": "allocation metadata; not number of channels"
+        }
+      }
+    },
+    "scale": {
+      "native_type": 1,
+      "native_modes": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "records": {
+        "0": {
+          "bytes": 40,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 3,
+              "offset": 4,
+              "bytes": 12
+            },
+            {
+              "name": "left_slope",
+              "type": "f32",
+              "count": 3,
+              "offset": 16,
+              "bytes": 12
+            },
+            {
+              "name": "right_slope",
+              "type": "f32",
+              "count": 3,
+              "offset": 28,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "1": {
+          "bytes": 16,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 3,
+              "offset": 4,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "2": {
+          "bytes": 28,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 3,
+              "offset": 4,
+              "bytes": 12
+            },
+            {
+              "name": "coefficients",
+              "type": "f32",
+              "count": 3,
+              "offset": 16,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "3": {
+          "bytes": 16,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 3,
+              "offset": 4,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        }
+      },
+      "special_modes": {
+        "5": {
+          "base": {
+            "bytes": 16,
+            "fields": [
+              {
+                "name": "base_time",
+                "type": "u32",
+                "count": 1,
+                "offset": 0,
+                "bytes": 4
+              },
+              {
+                "name": "base_value",
+                "type": "f32",
+                "count": 3,
+                "offset": 4,
+                "bytes": 12
+              }
+            ]
+          },
+          "channels": [
+            "axis0",
+            "axis1",
+            "axis2"
+          ],
+          "channel_type": "float",
+          "outer_count_role": "allocation metadata; not number of channels"
+        }
+      }
+    },
+    "rotation": {
+      "native_type": 2,
+      "native_modes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": {
+          "bytes": 20,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 4,
+              "offset": 4,
+              "bytes": 16
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "1": {
+          "bytes": 20,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 4,
+              "offset": 4,
+              "bytes": 16
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "2": {
+          "bytes": 32,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 4,
+              "offset": 4,
+              "bytes": 16
+            },
+            {
+              "name": "coefficients",
+              "type": "f32",
+              "count": 3,
+              "offset": 20,
+              "bytes": 12
+            }
+          ],
+          "evidence": "native-reader"
+        },
+        "3": {
+          "bytes": 20,
+          "fields": [
+            {
+              "name": "time",
+              "type": "i32",
+              "count": 1,
+              "offset": 0,
+              "bytes": 4
+            },
+            {
+              "name": "value",
+              "type": "f32",
+              "count": 4,
+              "offset": 4,
+              "bytes": 16
+            }
+          ],
+          "evidence": "native-reader"
+        }
+      },
+      "special_modes": {
+        "4": {
+          "base": {
+            "bytes": 20,
+            "fields": [
+              {
+                "name": "base_time",
+                "type": "i32",
+                "count": 1,
+                "offset": 0,
+                "bytes": 4
+              },
+              {
+                "name": "base_value",
+                "type": "f32",
+                "count": 4,
+                "offset": 4,
+                "bytes": 16
+              }
+            ]
+          },
+          "channels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "channel_type": "float",
+          "outer_count_role": "not number of channels"
+        }
+      }
+    }
+  },
+  "native_extension_classes": {
+    "BasicRenderScenario": {
+      "base": "Object",
+      "body_bytes": 0,
+      "native_decoder": "0x00687CD0",
+      "semantics": "native decoder consumes no body; runtime members are not implied",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "MotionBlur": {
+      "base": "Object",
+      "body_bytes": 0,
+      "native_decoder": "0x00687CD0",
+      "semantics": "native decoder consumes no body; runtime members are not implied",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "MotionBlurParam": {
+      "base": "Object",
+      "body_bytes": 0,
+      "native_decoder": "0x00687CD0",
+      "semantics": "native decoder consumes no body; runtime members are not implied",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "SceneEffect": {
+      "base": "Object",
+      "body_bytes": 0,
+      "native_decoder": "0x00687CD0",
+      "semantics": "native decoder consumes no body; runtime members are not implied",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "SceneEffectManager": {
+      "base": "Object",
+      "body_bytes": 0,
+      "native_decoder": "0x00687CD0",
+      "semantics": "native decoder consumes no body; runtime members are not implied",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "SceneEffectParam": {
+      "base": "Object",
+      "body_bytes": 0,
+      "native_decoder": "0x00687CD0",
+      "semantics": "native decoder consumes no body; runtime members are not implied",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "SmoothSequence": {
+      "base": "Object",
+      "body_bytes": 0,
+      "native_decoder": "0x00687CD0",
+      "semantics": "native decoder consumes no body; runtime members are not implied",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "ReHeadBand": {
+      "base": "Relement",
+      "extra_bytes": 0,
+      "native_decoder": "0x0061F7A0",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "ReSandEffect": {
+      "base": "Relement",
+      "extra": {
+        "bytes": 4,
+        "fields": [
+          {
+            "name": "render_flags",
+            "type": "u32",
+            "count": 1,
+            "offset": 0,
+            "bytes": 4
+          }
+        ]
+      },
+      "native_decoder": "0x00642710",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "ReBalloon": {
+      "base": "ReToonRigid",
+      "extra_bytes": 0,
+      "native_decoder": "0x006BB490",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "ReParticleEmitter": {
+      "base": "Relement",
+      "extra": {
+        "bytes": 4,
+        "fields": [
+          {
+            "name": "render_flags",
+            "type": "u32",
+            "count": 1,
+            "offset": 0,
+            "bytes": 4
+          }
+        ]
+      },
+      "optional_objects": [
+        "particle_controller"
+      ],
+      "native_decoder": "0x006BA5D0",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "PathTontroller": {
+      "base": "Tontroller",
+      "optional_fields": [
+        {
+          "name": "path_vector",
+          "type": "shared-keyframes",
+          "kind": "position"
+        },
+        {
+          "name": "path_scalar",
+          "type": "shared-keyframes",
+          "kind": "float"
+        }
+      ],
+      "fixed_tail": {
+        "bytes": 21,
+        "fields": [
+          {
+            "name": "parameter78",
+            "type": "u32",
+            "count": 1,
+            "offset": 0,
+            "bytes": 4
+          },
+          {
+            "name": "parameter7c",
+            "type": "u32",
+            "count": 1,
+            "offset": 4,
+            "bytes": 4
+          },
+          {
+            "name": "parameter80",
+            "type": "u16",
+            "count": 1,
+            "offset": 8,
+            "bytes": 2
+          },
+          {
+            "name": "parameter84",
+            "type": "u32",
+            "count": 1,
+            "offset": 10,
+            "bytes": 4
+          },
+          {
+            "name": "parameter88",
+            "type": "u16",
+            "count": 1,
+            "offset": 14,
+            "bytes": 2
+          },
+          {
+            "name": "flags",
+            "type": "u8",
+            "count": 5,
+            "offset": 16,
+            "bytes": 5
+          }
+        ]
+      },
+      "native_decoder": "0x006A3CB0",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "ParticleTontroller": {
+      "base": "Tontroller",
+      "fixed_tail": {
+        "bytes": 88,
+        "fields": [
+          {
+            "name": "parameter3c",
+            "type": "u32",
+            "count": 1,
+            "offset": 0,
+            "bytes": 4
+          },
+          {
+            "name": "parameter40",
+            "type": "u32",
+            "count": 1,
+            "offset": 4,
+            "bytes": 4
+          },
+          {
+            "name": "parameter44",
+            "type": "u32",
+            "count": 1,
+            "offset": 8,
+            "bytes": 4
+          },
+          {
+            "name": "parameter48",
+            "type": "u32",
+            "count": 1,
+            "offset": 12,
+            "bytes": 4
+          },
+          {
+            "name": "parameter4c",
+            "type": "u32",
+            "count": 1,
+            "offset": 16,
+            "bytes": 4
+          },
+          {
+            "name": "parameter54",
+            "type": "u32",
+            "count": 1,
+            "offset": 20,
+            "bytes": 4
+          },
+          {
+            "name": "parameter58",
+            "type": "u32",
+            "count": 1,
+            "offset": 24,
+            "bytes": 4
+          },
+          {
+            "name": "parameter5c",
+            "type": "u32",
+            "count": 1,
+            "offset": 28,
+            "bytes": 4
+          },
+          {
+            "name": "parameter60",
+            "type": "u32",
+            "count": 1,
+            "offset": 32,
+            "bytes": 4
+          },
+          {
+            "name": "parameter64",
+            "type": "u32",
+            "count": 1,
+            "offset": 36,
+            "bytes": 4
+          },
+          {
+            "name": "parameter68",
+            "type": "u32",
+            "count": 1,
+            "offset": 40,
+            "bytes": 4
+          },
+          {
+            "name": "parameter6c",
+            "type": "u32",
+            "count": 1,
+            "offset": 44,
+            "bytes": 4
+          },
+          {
+            "name": "flag70",
+            "type": "u8",
+            "count": 1,
+            "offset": 48,
+            "bytes": 1
+          },
+          {
+            "name": "parameter74",
+            "type": "u32",
+            "count": 1,
+            "offset": 49,
+            "bytes": 4
+          },
+          {
+            "name": "parameter78",
+            "type": "u32",
+            "count": 1,
+            "offset": 53,
+            "bytes": 4
+          },
+          {
+            "name": "parameter90",
+            "type": "u16",
+            "count": 1,
+            "offset": 57,
+            "bytes": 2
+          },
+          {
+            "name": "parameter7c",
+            "type": "u32",
+            "count": 1,
+            "offset": 59,
+            "bytes": 4
+          },
+          {
+            "name": "parameter80",
+            "type": "u32",
+            "count": 1,
+            "offset": 63,
+            "bytes": 4
+          },
+          {
+            "name": "flag84",
+            "type": "u8",
+            "count": 1,
+            "offset": 67,
+            "bytes": 1
+          },
+          {
+            "name": "parameter98",
+            "type": "u32",
+            "count": 1,
+            "offset": 68,
+            "bytes": 4
+          },
+          {
+            "name": "parameter9c",
+            "type": "u32",
+            "count": 1,
+            "offset": 72,
+            "bytes": 4
+          },
+          {
+            "name": "parametera0",
+            "type": "u32",
+            "count": 1,
+            "offset": 76,
+            "bytes": 4
+          },
+          {
+            "name": "parameter88",
+            "type": "u32",
+            "count": 1,
+            "offset": 80,
+            "bytes": 4
+          },
+          {
+            "name": "parameter8c",
+            "type": "u32",
+            "count": 1,
+            "offset": 84,
+            "bytes": 4
+          }
+        ]
+      },
+      "native_decoder": "0x006A72B0",
+      "semantics": "neutral raw words; parameter names refer to native object offsets, not disk offsets",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    },
+    "TontrollerGroup": {
+      "base": "NamedObject",
+      "fields": [
+        {
+          "name": "name",
+          "type": "utf16le-length-prefixed"
+        }
+      ],
+      "native_decoder": "0x00506FB0",
+      "parser_layouts": [
+        "modern"
+      ],
+      "evidence": "native decoder and synthetic fixtures; actual resource samples missing"
+    }
+  },
+  "scalar_evaluation": {
+    "modes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "command": "sample",
+    "time_domain": "raw-u32-key-ticks",
+    "mode2": {
+      "coefficient_order": [
+        "tension",
+        "continuity",
+        "bias"
+      ],
+      "preprocessing": [
+        "0x6A9C10",
+        "0x6A9D40"
+      ],
+      "runtime_stride": 32,
+      "disk_stride": 20,
+      "runtime_tangent_offsets": [
+        24,
+        28
+      ],
+      "actual_corpus_samples": 0,
+      "evidence": "native preprocessing and evaluation executed on synthetic inputs"
+    },
+    "controller_clock_applied": false,
+    "numeric_profile": "binary32 inputs/output, binary64 intermediates; x87 CW 0x027F",
+    "key_order": "strictly increasing unsigned times required for preview; parser retains other sequences",
+    "cursor": "starts at zero, retained in query order; reset only when tick < current key time",
+    "boundary": "advance only while tick > next key time; exact step boundary depends on cursor history",
+    "evidence": "isolated preserved native scalar routines compared bit-for-bit; not complete game playback"
+  },
+  "optional_object_rule": "u8 presence: zero absent, nonzero present; retain original byte",
+  "class_inventory": {
+    "command": "classes --json",
+    "notes": "runtime registrations and parser support are distinct; use pagination/prefix"
+  },
+  "native_evidence": {
+    "image_sha256": "90afad5a6bfe16427386cd5cd473026d46745eeb2e6c8e99e62bb0e26b7e9827",
+    "dispatch_table": "0x8146B8",
+    "dispatch_function": "0x6AF510"
+  },
+  "notes": [
+    "Native support describes this preserved client only.",
+    "Disk strides exclude runtime object overhead and derived interpolation data.",
+    "Times are exposed as i32; native evaluation may compare their bits as unsigned.",
+    "Float mode-2 coefficients are tension, continuity, bias; other value types remain separately unverified.",
+    "Rotation values contain four floats; quaternion component conventions remain under investigation.",
+    "Older opaque workspace tapes remain serializable."
+  ]
+}
